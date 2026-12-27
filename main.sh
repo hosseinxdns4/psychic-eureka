@@ -1,7 +1,7 @@
 #!/bin/bash
 
 random_name() {
-    tr -dc A-Za-z0-9 </dev/urandom | head -c 105
+    tr -dc A-Za-z0-9 </dev/urandom | head -c 20
 }
 
 MIN_TIME=650
